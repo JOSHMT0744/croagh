@@ -1,0 +1,29 @@
+{
+  "name": "croagh",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JOSHMT0744/croagh_animations.git"
+  },
+  "keywords": [
+    "Croagh",
+    "animations"
+  ],
+  "author": "Joshua Thompson",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/JOSHMT0744/croagh_animations/issues"
+  },
+  "homepage": "https://github.com/JOSHMT0744/croagh_animations#readme",
+  "dependencies": {
+    "three": "^0.160.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.11"
+  }
+}
